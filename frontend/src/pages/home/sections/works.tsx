@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { Section, SectionAction, FilterSelect, FilterTabs, ShowcaseCard, lift } from "@/components/blocks";
-import { SectionHeading } from "@/components/ui";
+import { RouteLink, SectionHeading } from "@/components/ui";
 import { KIND_LABELS, PROJECTS, PROJECT_FILTERS } from "@/constants/home";
 import type { ProjectKind } from "@/types";
 import { cn } from "@/lib/utils";
@@ -63,12 +63,14 @@ function Works() {
               whileHover={{ scale: 1.015 }}
               className={cn("relative", SPANS[i % SPANS.length], lift(i, LIFTS))}
             >
-              <ShowcaseCard
-                title={project.title}
-                chip={KIND_LABELS[project.kind]}
-                image={project.image}
-                gradient={project.gradient}
-              />
+              <RouteLink href={`${ROUTES.works}/${project.id}`}>
+                <ShowcaseCard
+                  title={project.title}
+                  chip={KIND_LABELS[project.kind]}
+                  image={project.image}
+                  gradient={project.gradient}
+                />
+              </RouteLink>
             </motion.li>
           ))}
         </AnimatePresence>

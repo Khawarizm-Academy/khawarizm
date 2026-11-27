@@ -1,6 +1,6 @@
 import { Section, Split } from "@/components/blocks";
 import { FadeIn } from "@/components/motion";
-import { Portrait, SectionHeading, buttonVariants } from "@/components/ui";
+import { Portrait, RouteLink, SectionHeading, buttonVariants } from "@/components/ui";
 import { ROUTES } from "@/router/routes";
 import { cn } from "@/lib/utils";
 
@@ -64,12 +64,12 @@ function About() {
             العالم الخوارزمي، وهدفنا أن نحوّل شغفك التقني إلى مهارة ومشروع.
           </p>
           <div className="mt-3">
-            <a
+            <RouteLink
               href={ROUTES.about}
               className={cn(buttonVariants({ variant: "surface", size: "lg" }))}
             >
               اعرف المزيد
-            </a>
+            </RouteLink>
           </div>
         </FadeIn>
       </Split>

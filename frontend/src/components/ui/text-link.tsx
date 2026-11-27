@@ -1,8 +1,10 @@
 import type { ComponentProps } from "react";
 import { ArrowLeft } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { RouteLink } from "./route-link";
 
-type TextLinkProps = ComponentProps<"a"> & {
+type TextLinkProps = Omit<ComponentProps<"a">, "href"> & {
+  href: string;
   /** `dark` uses the navy-section palette (white → gold on hover). */
   tone?: "light" | "dark";
 };
@@ -15,7 +17,7 @@ export function TextLink({
   ...props
 }: TextLinkProps) {
   return (
-    <a
+    <RouteLink
       {...props}
       className={cn(
         "group inline-flex cursor-pointer items-center gap-2 text-base leading-7.5",
@@ -37,6 +39,6 @@ export function TextLink({
         aria-hidden
         className="size-4 shrink-0 transition-transform duration-200 group-hover:-translate-x-1"
       />
-    </a>
+    </RouteLink>
   );
 }

@@ -1,4 +1,4 @@
-import { AtSign, Link as LinkIcon, Share2, Send } from "lucide-react";
+import { AtSign, ExternalLink, Link as LinkIcon, Share2, Send } from "lucide-react";
 import { useParams } from "react-router";
 import {
   BackLink,
@@ -11,18 +11,11 @@ import {
   VideoTile,
 } from "@/components/blocks";
 import { FadeIn } from "@/components/motion";
-import { SectionHeading } from "@/components/ui";
+import { RouteLink, SectionHeading } from "@/components/ui";
 import { KIND_LABELS, PROJECTS } from "@/constants/home";
 import { SEO } from "@/seo";
 import { ROUTES } from "@/router/routes";
 import { NotFoundPage } from "@/pages/not-found";
-
-/** The brief strip per Figma project sheet: category / client / date. ⚠️ sample values. */
-const META = (category: string): { label: string; value: string }[] => [
-  { label: "الفئة", value: category },
-  { label: "العميل", value: "[اسم العميل]" },
-  { label: "التاريخ", value: "[التاريخ]" },
-];
 
 const SHARE_ACTIONS = [
   { label: "مشاركة الرابط", icon: Share2, onSelect: () => typeof navigator !== "undefined" && void navigator.share?.({ title: document.title, url: window.location.href }) },
@@ -33,16 +26,16 @@ const SHARE_ACTIONS = [
 
 function ProjectPage() {
   const { projectId } = useParams();
-  const project = PROJECTS.find((item) => item.id === projectId) ?? PROJECTS[0];
+  const project = PROJECTS.find((item) => item.id === projectId);
   if (!project) return <NotFoundPage />;
   const related = PROJECTS.filter((item) => item.id !== project.id).slice(0, 2);
-  const gallery = [project.image, "/assets/projects/project-2.webp", "/assets/projects/project-3.webp", "/assets/projects/project-4.webp", "/assets/projects/project-1.webp"].filter(Boolean) as string[];
+  const gallery = project.gallery.length > 1 ? project.gallery.slice(1) : project.gallery;
 
   return (
     <>
       <SEO
         title={project.title}
-        description={`مشروع ${KIND_LABELS[project.kind]} من مشاريع خوارزم الرقمية.`}
+        description={project.description}
         canonical={`${ROUTES.works}/${project.id}`}
         image={project.image}
         breadcrumb={[
@@ -57,33 +50,37 @@ function ProjectPage() {
           <PageIntro
             eyebrow={KIND_LABELS[project.kind]}
             title={project.title}
-            lead="[وصف مختصر للمشروع]"
-            note="[تفاصيل تُضاف لاحقًا]"
+            lead={project.description}
+            note={project.note}
           />
         </FadeIn>
         <FadeIn className="mx-auto mt-20 max-w-142.5 md:mt-28" delay={0.08}>
-          <MetaStrip items={META(KIND_LABELS[project.kind])} />
+          <MetaStrip
+            items={[
+              { label: "الفئة", value: KIND_LABELS[project.kind] },
+              { label: "العميل", value: project.client },
+              { label: "التاريخ", value: project.date },
+            ]}
+          />
         </FadeIn>
         <FadeIn className="mt-16 md:mt-24" delay={0.12}>
           <div className={`relative h-80 overflow-hidden rounded-md bg-gradient-to-br md:h-180 ${project.gradient}`}>
-            {project.image && (
-              <img src={project.image} alt="" className="h-full w-full object-cover" />
-            )}
+            {project.image && <img src={project.image} alt={project.title} className="h-full w-full object-cover" />}
             <div aria-hidden className="absolute inset-0 bg-navy/20" />
           </div>
         </FadeIn>
 
         <FadeIn className="mx-auto mt-20 max-w-142.5 md:mt-28" delay={0.08}>
           <SectionHeading title="التحدي" />
-          <p className="mt-8 text-base leading-8 text-muted">[وصف التحدي]</p>
+          <p className="mt-8 text-base leading-8 text-muted">{project.challenge}</p>
         </FadeIn>
         <FadeIn className="mt-16 grid gap-6 md:grid-cols-[270px_270px_570px] md:grid-rows-2" delay={0.1}>
-          {gallery.slice(1).map((src) => (
-            <img key={src} src={src} alt="" className="h-52 w-full rounded-md object-cover md:h-52" />
+          {gallery.slice(0, 3).map((src) => (
+            <img key={src} src={src} alt={`${project.title} — لقطة من المشروع`} className="h-52 w-full rounded-md object-cover md:h-52" />
           ))}
           <VideoTile
             src={project.image ?? gallery[0]}
-            duration="2:14"
+            duration=""
             playSize="md"
             dim
             className="row-span-2 h-80 bg-navy md:col-start-3 md:row-start-1 md:h-full"
@@ -92,21 +89,26 @@ function ProjectPage() {
 
         <FadeIn className="mx-auto mt-20 max-w-142.5 md:mt-28" delay={0.08}>
           <SectionHeading title="الحل" />
-          <p className="mt-8 text-base leading-8 text-muted">[وصف الحل]</p>
+          <p className="mt-8 text-base leading-8 text-muted">{project.solution}</p>
+          <RouteLink
+            href={project.liveUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="mt-8 inline-flex items-center gap-2 font-heading text-base font-bold text-brand-ink transition-colors hover:text-foreground"
+          >
+            زيارة المشروع <ExternalLink className="size-4" />
+          </RouteLink>
         </FadeIn>
-        <ShareRow
-          className="mt-12"
-          actions={SHARE_ACTIONS}
-        />
+        <ShareRow className="mt-12" actions={SHARE_ACTIONS} />
       </Section>
 
       <Section tone="background" containerClassName="border-t border-border py-16 md:py-20">
         <h2 className="font-heading text-2xl font-bold text-foreground">مشاريع ذات صلة</h2>
         <div className="mt-10 grid gap-8 md:grid-cols-2">
           {related.map((item) => (
-            <a key={item.id} href={`${ROUTES.works}/${item.id}`}>
+            <RouteLink key={item.id} href={`${ROUTES.works}/${item.id}`}>
               <ShowcaseCard title={item.title} chip={KIND_LABELS[item.kind]} image={item.image} gradient={item.gradient} />
-            </a>
+            </RouteLink>
           ))}
         </div>
       </Section>

@@ -14,8 +14,16 @@ export type Project = {
   id: string;
   title: string;
   kind: ProjectKind;
+  description: string;
+  client: string;
+  date: string;
+  challenge: string;
+  solution: string;
+  note: string;
+  liveUrl: string;
   image?: string;
-  /** Tailwind gradient classes used until real project images exist. */
+  gallery: string[];
+  /** Tailwind gradient classes provide a branded mat behind each real project image. */
   gradient: string;
 };
 

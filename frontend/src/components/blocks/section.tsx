@@ -1,6 +1,7 @@
 import type { ComponentProps, ReactNode } from "react";
 import { Container } from "@/components/layout";
 import { buttonVariants } from "@/components/ui";
+import { RouteLink } from "@/components/ui";
 import { cn } from "@/lib/utils";
 
 /** Background canvases shared by every Figma section band. */
@@ -52,9 +53,9 @@ function SectionAction({
 }: SectionActionProps) {
   return (
     <div className={cn("flex justify-center", rowClassName)}>
-      <a href={href} className={cn(buttonVariants({ variant }), className)}>
+      <RouteLink href={href} className={cn(buttonVariants({ variant }), className)}>
         {children}
-      </a>
+      </RouteLink>
     </div>
   );
 }

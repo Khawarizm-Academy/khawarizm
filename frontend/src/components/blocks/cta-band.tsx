@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { FadeIn } from "@/components/motion";
 import { buttonVariants } from "@/components/ui";
+import { RouteLink } from "@/components/ui";
 import { cn } from "@/lib/utils";
 
 type CtaBandProps = {
@@ -43,12 +44,12 @@ function CtaBand({
             {description}
           </p>
         )}
-        <a
+        <RouteLink
           href={cta.href}
           className={cn(buttonVariants({ variant: "surface", size: "lg" }), "mt-2")}
         >
           {cta.label}
-        </a>
+        </RouteLink>
       </FadeIn>
       {media && (
         <FadeIn y={24} delay={0.1}>

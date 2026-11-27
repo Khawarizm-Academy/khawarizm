@@ -3,6 +3,7 @@ export * from "./doodles";
 export * from "./form";
 export * from "./photo-frame";
 export * from "./placeholder";
+export * from "./route-link";
 export * from "./rating";
 export * from "./section-heading";
 export * from "./shapes";

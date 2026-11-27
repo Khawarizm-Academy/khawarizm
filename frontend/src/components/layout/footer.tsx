@@ -9,6 +9,7 @@ import {
 import { ROUTES } from "@/router/routes";
 import type { NavItem } from "@/types";
 import { cn } from "@/lib/utils";
+import { RouteLink } from "@/components/ui";
 import { Container } from "./container";
 
 const SOCIALS = [
@@ -29,12 +30,12 @@ function FooterColumn({ title, items }: { title: string; items: NavItem[] }) {
       <ul className="flex flex-col items-center gap-2.5 md:items-start">
         {items.map((item) => (
           <li key={item.label}>
-            <a
+            <RouteLink
               href={item.href}
               className="font-sans text-base leading-7.5 text-foreground transition-colors hover:text-brand-ink"
             >
               {item.label}
-            </a>
+            </RouteLink>
           </li>
         ))}
       </ul>
@@ -82,7 +83,7 @@ function Footer() {
             <ul className="flex items-center gap-10 md:gap-16">
               {FOOTER_LEGAL.map((item) => (
                 <li key={item.label}>
-                  <a
+                  <RouteLink
                     href={item.href}
                     className={cn(
                       "font-sans text-base leading-7.5 text-foreground",
@@ -90,7 +91,7 @@ function Footer() {
                     )}
                   >
                     {item.label}
-                  </a>
+                  </RouteLink>
                 </li>
               ))}
             </ul>

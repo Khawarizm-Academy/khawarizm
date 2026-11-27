@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { Menu, X } from "lucide-react";
-import { buttonVariants } from "@/components/ui";
+import { buttonVariants, RouteLink } from "@/components/ui";
 import { NAV_ITEMS } from "@/constants/site";
 import { ROUTES } from "@/router/routes";
 import { cn } from "@/lib/utils";
@@ -33,15 +33,15 @@ function Header() {
           <ul className="flex items-center gap-6">
             {NAV_ITEMS.map((item) => (
               <li key={item.label}>
-                <a href={item.href} className={linkClass}>
+                <RouteLink href={item.href} className={linkClass}>
                   {item.label}
-                </a>
+                </RouteLink>
               </li>
             ))}
           </ul>
         </nav>
 
-        <a
+        <RouteLink
           href={ROUTES.contact}
           className={cn(
             buttonVariants({ variant: "light", size: "lg" }),
@@ -49,7 +49,7 @@ function Header() {
           )}
         >
           تواصل معنا
-        </a>
+        </RouteLink>
 
         <button
           type="button"
@@ -77,17 +77,17 @@ function Header() {
               <ul className="flex flex-col">
                 {NAV_ITEMS.map((item) => (
                   <li key={item.label}>
-                    <a
+                    <RouteLink
                       href={item.href}
                       onClick={() => setOpen(false)}
                       className="block border-b border-white/10 py-3 font-sans text-base text-white"
                     >
                       {item.label}
-                    </a>
+                    </RouteLink>
                   </li>
                 ))}
               </ul>
-              <a
+              <RouteLink
                 href={ROUTES.contact}
                 onClick={() => setOpen(false)}
                 className={cn(
@@ -96,7 +96,7 @@ function Header() {
                 )}
               >
                 تواصل معنا
-              </a>
+              </RouteLink>
             </Container>
           </motion.div>
         )}
