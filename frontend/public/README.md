@@ -4,9 +4,15 @@ Served verbatim at the site root (`/favicon.svg`, …) — referenced from
 `../index.html`; do **not** import files from here in code (that's what
 `../src/assets/` is for).
 
-| File          | Status |
-| ------------- | ------ |
-| `favicon.svg` | ✅ referenced by `index.html` (keep in sync with the brand square: gold framed square on navy) |
-| `icons.svg`   | ⚠️ unused legacy sprite from the pre-Figma build; the app now uses lucide-react icons — safe to delete |
+| File / folder    | Status |
+| ---------------- | ------ |
+| `favicon.svg`    | ✅ referenced by `index.html` and the organization schema (copy of the Khawarizm logo emblem) |
+| `og-image.png`   | ✅ default social-share card, referenced by `src/seo/siteConfig.ts` (regenerate with `bun scripts/generate-og-image.ts`) |
+| `assets/`        | ✅ feature-grouped images — see [`assets/README.md`](./assets/README.md) for the full map |
+| `robots.txt`     | ✅ crawler rules |
+| `sitemap.xml`    | ✅ generated sitemap |
+| `manus-routes.json` | ✅ route manifest used by the build tooling |
 
-When adding: hash-free, referenced by absolute URL (`/…`) only.
+When adding: hash-free, referenced by absolute URL (`/…`) only. If the
+file is not shipped to the browser, keep it outside `public/` (see
+`../unused-assets/`).

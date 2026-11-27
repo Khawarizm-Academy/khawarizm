@@ -274,7 +274,9 @@ data (or an API client in `src/services`) before launch.
   Send / Share2 on gold circles.
 - Old design’s desktop footer headings were gold, mobile were brown —
   unified as `text-brand-ink` for readability.
-- `src/assets/hero.png`, `react.svg`, `vite.svg` and `public/icons.svg`
-  are currently **unused** (see those folders’ READMEs).
+- Unreferenced Figma exports and the old placeholder logos live in
+  `unused-assets/` (outside `public/`, so they never ship) — see its
+  README before deleting anything. Live images are grouped by feature in
+  `public/assets/`; see `public/assets/README.md` for the full map.
 - Build warns about a >500 kB JS chunk (motion + lucide); harmless
   until code-splitting is wanted.

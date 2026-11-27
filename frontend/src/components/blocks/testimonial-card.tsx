@@ -1,7 +1,12 @@
 import { cn } from "@/lib/utils";
 
 /** Exact Figma rating-glyph strips shipped in `/assets` — one per card position. */
-const RATING_STRIPS = ["41-445.svg", "41-456.svg", "41-467.svg", "41-478.svg"] as const;
+const RATING_STRIPS = [
+  "testimonials/rating-1.svg",
+  "testimonials/rating-2.svg",
+  "testimonials/rating-3.svg",
+  "testimonials/rating-4.svg",
+] as const;
 
 /** Figma masonry quirks: 1px gold border per card, partial corner rounding per position. */
 const CARD_CORNER: Record<number, string> = {

@@ -1,5 +1,5 @@
-import heroLaptop from "@/assets/hero-laptop.png";
-import heroPortrait from "@/assets/hero-portrait.png";
+import heroLaptop from "@/assets/home/hero-laptop.png";
+import heroPortrait from "@/assets/home/hero-portrait.png";
 import { GraduationCap, Globe, Smartphone } from "lucide-react";
 import type {
   Course,
@@ -64,28 +64,28 @@ export const PROJECTS: Project[] = [
     id: "project-one",
     title: "[اسم المشروع]",
     kind: "app",
-    image: "/assets/41-307.webp",
+    image: "/assets/projects/project-1.webp",
     gradient: "from-[#d9cfc4] via-[#c9bdb0] to-[#a99d92]",
   },
   {
     id: "project-two",
     title: "[اسم المشروع]",
     kind: "website",
-    image: "/assets/41-316.webp",
+    image: "/assets/projects/project-2.webp",
     gradient: "from-[#7f95d8] via-[#c28fb4] to-[#e7a58f]",
   },
   {
     id: "project-three",
     title: "[اسم المشروع]",
     kind: "website",
-    image: "/assets/41-325.webp",
+    image: "/assets/projects/project-3.webp",
     gradient: "from-[#9d8fd0] via-[#c7a0c9] to-[#e6b8a8]",
   },
   {
     id: "project-four",
     title: "[اسم المشروع]",
     kind: "other",
-    image: "/assets/41-334.webp",
+    image: "/assets/projects/project-4.webp",
     gradient: "from-[#b9b1a8] via-[#a39a90] to-[#8b8279]",
   },
 ];
@@ -116,24 +116,24 @@ export const TESTIMONIALS: Testimonial[] = [
     quote: "[نص رأي مؤقت]",
     name: "[اسم العميل]",
     role: "[الجهة / الدورة]",
-    avatar: "/assets/41-452.webp",
+    avatar: "/assets/testimonials/avatar-1.webp",
   },
   {
     quote: "[نص رأي مؤقت]",
     name: "[اسم العميل]",
     role: "[الجهة / الدورة]",
-    avatar: "/assets/41-463.webp",
+    avatar: "/assets/testimonials/avatar-2.webp",
   },
   {
     quote: "[نص رأي مؤقت]",
     name: "[اسم العميل]",
     role: "[الجهة / الدورة]",
-    avatar: "/assets/41-474.webp",
+    avatar: "/assets/testimonials/avatar-3.webp",
   },
   {
     quote: "[نص رأي مؤقت]",
     name: "[اسم العميل]",
     role: "[الجهة / الدورة]",
-    avatar: "/assets/41-485.webp",
+    avatar: "/assets/testimonials/avatar-4.webp",
   },
 ];

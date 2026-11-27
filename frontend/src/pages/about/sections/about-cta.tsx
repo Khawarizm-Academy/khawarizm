@@ -8,7 +8,7 @@ export function AboutCta() {
         title="جاهز تبدأ مشروعك؟"
         description="تواصل معنا اليوم، وسنساعدك في تحويل فكرتك إلى مشروع حقيقي."
         cta={{ href: ROUTES.contact, label: "تواصل معنا" }}
-        media={<img src="/assets/41-3240.svg" alt="" className="mx-auto w-full max-w-110 object-contain" />}
+        media={<img src="/assets/shared/cta-illustration.svg" alt="" className="mx-auto w-full max-w-110 object-contain" />}
         className="md:gap-16 md:py-20"
       />
     </Section>

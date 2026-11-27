@@ -3,7 +3,7 @@ import { cn } from "@/lib/utils";
 import { ROUTES } from "@/router/routes";
 import { SITE } from "@/constants/site";
 
-/** Wordmark from the Figma brand lockup: a gold-framed square with a solid gold core, next to the (Readex Pro) wordmark. Swap the frame for the final logo asset here only when the SVG file arrives. */
+/** Brand emblem from the final Khawarizm logo asset (square, 1300×1300). */
 export function Logo({ className }: { className?: string }) {
   return (
     <Link
@@ -14,7 +14,11 @@ export function Logo({ className }: { className?: string }) {
         className,
       )}
     >
-      <img src="/assets/41-54.svg" alt="خوارزم" className="h-12 w-38 object-contain" />
+      <img
+        src="/assets/brand/logo.svg"
+        alt="خوارزم"
+        className="h-16 w-16 rounded-md object-contain"
+      />
     </Link>
   );
 }

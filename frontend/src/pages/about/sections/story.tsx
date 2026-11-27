@@ -29,14 +29,14 @@ export function AboutStory({ staggerGallery = false }: AboutStoryProps) {
           <FadeIn className="mt-20" delay={0.1}>
             <div className="grid gap-7.5 md:grid-cols-[270px_270px_570px] md:grid-rows-2">
               <div className="order-first col-span-2 row-span-2 grid grid-cols-2 gap-7.5 md:order-none md:col-span-2 md:col-start-1 md:row-span-2">
-                <img src="/assets/41-3096.webp" alt="" className={`h-52 w-full rounded-md object-cover ${staggerGallery ? "md:translate-y-6" : ""}`} />
-                <img src="/assets/41-3100.webp" alt="" className={`h-52 w-full rounded-md object-cover ${staggerGallery ? "md:-translate-y-6" : ""}`} />
-                <img src="/assets/41-3104.webp" alt="" className={`h-52 w-full rounded-md object-cover ${staggerGallery ? "md:translate-y-6" : ""}`} />
-                <img src="/assets/41-3108.webp" alt="" className={`h-52 w-full rounded-md object-cover ${staggerGallery ? "md:-translate-y-6" : ""}`} />
+                <img src="/assets/about/story-gallery-1.webp" alt="" className={`h-52 w-full rounded-md object-cover ${staggerGallery ? "md:translate-y-6" : ""}`} />
+                <img src="/assets/about/story-gallery-2.webp" alt="" className={`h-52 w-full rounded-md object-cover ${staggerGallery ? "md:-translate-y-6" : ""}`} />
+                <img src="/assets/about/story-gallery-3.webp" alt="" className={`h-52 w-full rounded-md object-cover ${staggerGallery ? "md:translate-y-6" : ""}`} />
+                <img src="/assets/about/story-gallery-4.webp" alt="" className={`h-52 w-full rounded-md object-cover ${staggerGallery ? "md:-translate-y-6" : ""}`} />
               </div>
               <div className="order-last col-span-2 overflow-hidden rounded-md md:order-none md:col-start-3 md:row-span-2 md:col-span-1">
                 <VideoTile
-                  src="/assets/41-3085.webp"
+                  src="/assets/about/story-main.webp"
                   label={playing ? "إيقاف الفيديو التعريفي" : "تشغيل الفيديو التعريفي"}
                   duration="1:45"
                   onToggle={() => setPlaying((value) => !value)}

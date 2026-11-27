@@ -30,7 +30,7 @@ function HeroArt({ images }: { images: HeroImages }) {
     <div aria-hidden dir="ltr" className="w-full">
       {/* Mobile */}
       <div className="relative h-90 md:hidden">
-        <img src="/assets/41-72.svg" alt="" className="absolute inset-0 h-full w-full object-contain" />
+        <img src="/assets/home/hero-illustration.svg" alt="" className="absolute inset-0 h-full w-full object-contain" />
         <div className="hidden">
         <PhotoFrame
           tone="ghost"
@@ -56,7 +56,7 @@ function HeroArt({ images }: { images: HeroImages }) {
         transition={{ duration: 0.6, delay: 0.15, ease: "easeOut" }}
         className="relative hidden h-130 w-197.5 origin-left md:block md:scale-[0.825] lg:scale-[1.2] min-[1100px]:-translate-x-[120px] min-[1100px]:scale-[1.5] [&>*:not(img)]:hidden"
       >
-        <img src="/assets/41-72.svg" alt="" className="absolute inset-0 h-full w-full object-contain" />
+        <img src="/assets/home/hero-illustration.svg" alt="" className="absolute inset-0 h-full w-full object-contain" />
         {/* Navy disc */}
         <div className="absolute left-[13.9%] top-[17.7%] aspect-square w-[42%] rounded-full bg-navy-surface" />
 

@@ -7,8 +7,8 @@ export const ABOUT_STATS: Stat[] = [
 ];
 
 export const TEAM = [
-  { image: "/assets/41-3145.webp", name: "[اسم عضو الفريق]", role: "[المسمى الوظيفي]" },
-  { image: "/assets/41-3149.webp", name: "[اسم عضو الفريق]", role: "[المسمى الوظيفي]" },
-  { image: "/assets/41-3153.webp", name: "[اسم عضو الفريق]", role: "[المسمى الوظيفي]" },
-  { image: "/assets/41-3157.webp", name: "[اسم عضو الفريق]", role: "[المسمى الوظيفي]" },
+  { image: "/assets/about/team-1.webp", name: "[اسم عضو الفريق]", role: "[المسمى الوظيفي]" },
+  { image: "/assets/about/team-2.webp", name: "[اسم عضو الفريق]", role: "[المسمى الوظيفي]" },
+  { image: "/assets/about/team-3.webp", name: "[اسم عضو الفريق]", role: "[المسمى الوظيفي]" },
+  { image: "/assets/about/team-4.webp", name: "[اسم عضو الفريق]", role: "[المسمى الوظيفي]" },
 ] as const;

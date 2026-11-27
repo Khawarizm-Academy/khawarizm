@@ -2,7 +2,7 @@ export default function FigmaReference() {
   return (
     <div data-layer="1_Home_Agency_Dektop" data-node-id="41-52" className="HomeAgencyDektop w-[1440px] h-[7764px] relative bg-white overflow-hidden">
   <div data-layer="background" data-node-id="41-53" className="Background w-[1440px] h-[880px] left-0 top-0 absolute bg-[#0f1f45]" />
-  <img data-layer="Logo (placeholder)" data-node-id="41-54" className="LogoPlaceholder w-[152px] h-12 left-[1153px] top-[16px] absolute overflow-hidden" src="/assets/41-54.svg" />
+  <img data-layer="Logo" data-node-id="41-54" className="LogoPlaceholder w-[152px] h-12 left-[1153px] top-[16px] absolute object-contain" src="/assets/brand/logo.svg" alt="خوارزم" />
   <div data-layer="About Services Prici" data-node-id="41-58" className="AboutServicesPrici left-[437px] top-[28px] absolute text-center justify-start text-white text-base font-normal font-['Almarai']">الرئيسية                          الخدمات                          الأعمال                          الدورات                          من نحن</div>
   <div data-layer="Dark/Button/Secondary/Text" data-node-id="41-59" className="DarkButtonSecondaryText h-12 px-8 left-[149px] top-[16px] absolute rounded-md outline outline-1 outline-offset-[-1px] outline-white/30 inline-flex justify-center items-center">
     <div data-layer="تصفح الدورات" data-node-id="I41-59;31:81" className="justify-start text-white text-[15px] font-semibold font-['Readex_Pro']">تواصل معنا</div>
@@ -14,9 +14,9 @@ export default function FigmaReference() {
   <div data-layer="Light/Button/Primary/Text" data-node-id="41-64" className="LightButtonPrimaryText h-12 px-8 left-[1143px] top-[612px] absolute bg-[#e5b65c] rounded-md inline-flex justify-center items-center">
     <div data-layer="ابدأ مشروعك" data-node-id="I41-64;31:17" className="justify-start text-[#0f1f45] text-[15px] font-semibold font-['Readex_Pro']">تصفح الدورات</div>
   </div>
-  <img data-layer="pic" data-node-id="41-72" className="Pic w-[570px] h-[601.93px] left-[193px] top-[168px] absolute" src="/assets/41-72.svg" />
+  <img data-layer="pic" data-node-id="41-72" className="Pic w-[570px] h-[601.93px] left-[193px] top-[168px] absolute" src="/assets/home/hero-illustration.svg" />
   <div data-layer="bg" data-node-id="41-105" className="Bg w-[1440px] h-[10468px] left-0 top-[880px] absolute bg-[#fbf3e3]" />
-  <img data-layer="pic" data-node-id="41-113" className="Pic w-[566px] h-[585px] left-[735px] top-[1008px] absolute" src="/assets/41-113.svg" />
+  <img data-layer="pic" data-node-id="41-113" className="Pic w-[566px] h-[585px] left-[735px] top-[1008px] absolute" src="/assets/home/about-illustration.svg" />
   <div data-layer="About" data-node-id="41-134" className="About left-[548px] top-[1078px] absolute text-right justify-start text-[#8a5c14] text-base font-medium font-['Readex_Pro']">من نحن</div>
   <div data-layer="An Experience Design" data-node-id="41-135" className="AnExperienceDesign w-[440px] left-[165px] top-[1130px] absolute text-right justify-start text-[#0f1f45] text-[56px] font-extrabold font-['Cairo']">أكاديمية تقنية واستوديو رقمي</div>
   <div data-layer="Provides a full serv" data-node-id="41-136" className="ProvidesAFullServ left-[322px] top-[1284px] absolute text-right justify-start text-[#0f1f45] text-xl font-normal font-['Almarai']">نعلّم البرمجة ونبني المنتجات الرقمية</div>
@@ -69,7 +69,7 @@ export default function FigmaReference() {
   <div data-layer="Bitmap" data-node-id="41-304" className="Bitmap w-[470px] h-[416px] left-[835px] top-[3208px] absolute">
     <div data-layer="Mask" data-node-id="41-305" className="Mask w-[470px] h-[416px] left-0 top-0 absolute bg-[#9b9a9b] rounded-md" />
     <div data-layer="Mask" data-node-id="41-306" className="Mask w-[470px] h-[416px] left-0 top-0 absolute bg-[#9b9a9b] rounded-md" />
-    <img data-layer="Bitmap" data-node-id="41-307" className="Bitmap w-[470px] h-[416px] left-0 top-0 absolute" src="/assets/41-307.webp" />
+    <img data-layer="Bitmap" data-node-id="41-307" className="Bitmap w-[470px] h-[416px] left-0 top-0 absolute" src="/assets/projects/project-1.webp" />
     <div data-layer="overlay" data-node-id="41-308" className="Overlay w-[470px] h-[416px] left-0 top-0 absolute opacity-30 bg-[#0f1f45] rounded-md" />
   </div>
   <div data-layer="tag" data-node-id="41-309" className="Tag w-[84px] h-[38px] left-[1173px] top-[3464px] absolute overflow-hidden">
@@ -80,7 +80,7 @@ export default function FigmaReference() {
   <div data-layer="Bitmap" data-node-id="41-313" className="Bitmap w-[670px] h-[416px] left-[135px] top-[3208px] absolute">
     <div data-layer="Mask" data-node-id="41-314" className="Mask w-[670px] h-[416px] left-0 top-0 absolute bg-[#9b9a9b] rounded-md" />
     <div data-layer="Mask" data-node-id="41-315" className="Mask w-[670px] h-[416px] left-0 top-0 absolute bg-[#9b9a9b] rounded-md" />
-    <img data-layer="Bitmap" data-node-id="41-316" className="Bitmap w-[670px] h-[416px] left-0 top-0 absolute" src="/assets/41-316.webp" />
+    <img data-layer="Bitmap" data-node-id="41-316" className="Bitmap w-[670px] h-[416px] left-0 top-0 absolute" src="/assets/projects/project-2.webp" />
     <div data-layer="overlay" data-node-id="41-317" className="Overlay w-[670px] h-[416px] left-0 top-0 absolute opacity-30 bg-[#0f1f45] rounded-md" />
   </div>
   <div data-layer="tag" data-node-id="41-318" className="Tag w-[102px] h-[38px] left-[655px] top-[3464px] absolute overflow-hidden">
@@ -91,7 +91,7 @@ export default function FigmaReference() {
   <div data-layer="Bitmap" data-node-id="41-322" className="Bitmap w-[670px] h-[416px] left-[635px] top-[3656px] absolute">
     <div data-layer="Mask" data-node-id="41-323" className="Mask w-[670px] h-[416px] left-0 top-0 absolute bg-[#9b9a9b] rounded-md" />
     <div data-layer="Mask" data-node-id="41-324" className="Mask w-[670px] h-[416px] left-0 top-0 absolute bg-[#9b9a9b] rounded-md" />
-    <img data-layer="Bitmap" data-node-id="41-325" className="Bitmap w-[670px] h-[416px] left-0 top-0 absolute" src="/assets/41-325.webp" />
+    <img data-layer="Bitmap" data-node-id="41-325" className="Bitmap w-[670px] h-[416px] left-0 top-0 absolute" src="/assets/projects/project-3.webp" />
     <div data-layer="overlay" data-node-id="41-326" className="Overlay w-[670px] h-[416px] left-0 top-0 absolute opacity-30 bg-[#0f1f45] rounded-md" />
   </div>
   <div data-layer="tag" data-node-id="41-327" className="Tag w-[116px] h-[38px] left-[1141px] top-[3912px] absolute overflow-hidden">
@@ -102,7 +102,7 @@ export default function FigmaReference() {
   <div data-layer="Bitmap" data-node-id="41-331" className="Bitmap w-[470px] h-[416px] left-[135px] top-[3656px] absolute">
     <div data-layer="Mask" data-node-id="41-332" className="Mask w-[470px] h-[416px] left-0 top-0 absolute bg-[#9b9a9b] rounded-md" />
     <div data-layer="Mask" data-node-id="41-333" className="Mask w-[470px] h-[416px] left-0 top-0 absolute bg-[#9b9a9b] rounded-md" />
-    <img data-layer="Bitmap" data-node-id="41-334" className="Bitmap w-[470px] h-[416px] left-0 top-0 absolute" src="/assets/41-334.webp" />
+    <img data-layer="Bitmap" data-node-id="41-334" className="Bitmap w-[470px] h-[416px] left-0 top-0 absolute" src="/assets/projects/project-4.webp" />
     <div data-layer="overlay" data-node-id="41-335" className="Overlay w-[470px] h-[416px] left-0 top-0 absolute opacity-30 bg-[#0f1f45] rounded-md" />
   </div>
   <div data-layer="tag" data-node-id="41-336" className="Tag w-[86px] h-[38px] left-[471px] top-[3912px] absolute overflow-hidden">
@@ -148,27 +148,27 @@ export default function FigmaReference() {
   <div data-layer="Testimonials" data-node-id="41-442" className="Testimonials left-[652.50px] top-[5496px] absolute text-center justify-start text-[#8a5c14] text-base font-medium font-['Readex_Pro']">آراء العملاء والطلاب</div>
   <div data-layer="What Our Clients Say" data-node-id="41-443" className="WhatOurClientsSay left-[454.50px] top-[5548px] absolute text-center justify-start text-[#0f1f45] text-[56px] font-extrabold font-['Cairo']">ماذا يقول عنا عملاؤنا</div>
   <div data-layer="Rectangle" data-node-id="41-444" className="Rectangle w-[586px] h-[400px] left-[719px] top-[5740px] absolute bg-white rounded-tl-md shadow-[0px_32px_64px_0px_rgba(15,31,69,0.04)] border border-[#ebd9b0]" />
-  <img data-layer="star" data-node-id="41-445" className="Star w-[152px] h-6 left-[1105px] top-[5788px] absolute" src="/assets/41-445.svg" />
+  <img data-layer="star" data-node-id="41-445" className="Star w-[152px] h-6 left-[1105px] top-[5788px] absolute" src="/assets/testimonials/rating-1.svg" />
   <div data-layer="A digital agency is" data-node-id="41-451" className="ADigitalAgencyIs w-[490px] left-[767px] top-[5848px] absolute text-right justify-start text-[#0f1f45]/60 text-base font-normal font-['Almarai']">[نص رأي مؤقت]</div>
-  <img data-layer="Oval" data-node-id="41-452" className="Oval w-20 h-20 left-[1177px] top-[6012px] absolute rounded-full" src="/assets/41-452.webp" />
+  <img data-layer="Oval" data-node-id="41-452" className="Oval w-20 h-20 left-[1177px] top-[6012px] absolute rounded-full" src="/assets/testimonials/avatar-1.webp" />
   <div data-layer="Alan Martí" data-node-id="41-453" className="AlanMart left-[1004px] top-[6021px] absolute text-right justify-start text-[#0f1f45] text-2xl font-bold font-['Readex_Pro']">[اسم العميل]</div>
   <div data-layer="Meta Inc." data-node-id="41-454" className="MetaInc left-[1051px] top-[6056px] absolute text-right justify-start text-[#0f1f45] text-base font-normal font-['Almarai']">[الجهة / الدورة]</div>
   <div data-layer="Rectangle" data-node-id="41-455" className="Rectangle w-[586px] h-[336px] left-[134px] top-[5740px] absolute rounded-tr-md border border-[#ebd9b0]" />
-  <img data-layer="star" data-node-id="41-456" className="Star w-[152px] h-6 left-[520px] top-[5788px] absolute" src="/assets/41-456.svg" />
+  <img data-layer="star" data-node-id="41-456" className="Star w-[152px] h-6 left-[520px] top-[5788px] absolute" src="/assets/testimonials/rating-2.svg" />
   <div data-layer="Provide your busines" data-node-id="41-462" className="ProvideYourBusines w-[490px] left-[182px] top-[5848px] absolute text-right justify-start text-[#0f1f45]/60 text-base font-normal font-['Almarai']">[نص رأي مؤقت]</div>
-  <img data-layer="Oval" data-node-id="41-463" className="Oval w-20 h-20 left-[592px] top-[5948px] absolute rounded-full" src="/assets/41-463.webp" />
+  <img data-layer="Oval" data-node-id="41-463" className="Oval w-20 h-20 left-[592px] top-[5948px] absolute rounded-full" src="/assets/testimonials/avatar-2.webp" />
   <div data-layer="Richardo Kann" data-node-id="41-464" className="RichardoKann left-[419px] top-[5957px] absolute text-right justify-start text-[#0f1f45] text-2xl font-bold font-['Readex_Pro']">[اسم العميل]</div>
   <div data-layer="Photogram" data-node-id="41-465" className="Photogram left-[466px] top-[5992px] absolute text-right justify-start text-[#0f1f45] text-base font-normal font-['Almarai']">[الجهة / الدورة]</div>
   <div data-layer="Rectangle" data-node-id="41-466" className="Rectangle w-[586px] h-[336px] left-[719px] top-[6139px] absolute rounded-bl-md rounded-br-md border border-[#ebd9b0]" />
-  <img data-layer="star" data-node-id="41-467" className="Star w-[152px] h-6 left-[1105px] top-[6188px] absolute" src="/assets/41-467.svg" />
+  <img data-layer="star" data-node-id="41-467" className="Star w-[152px] h-6 left-[1105px] top-[6188px] absolute" src="/assets/testimonials/rating-3.svg" />
   <div data-layer="Outsource your digit" data-node-id="41-473" className="OutsourceYourDigit w-[490px] left-[767px] top-[6248px] absolute text-right justify-start text-[#0f1f45]/60 text-base font-normal font-['Almarai']">[نص رأي مؤقت]</div>
-  <img data-layer="Oval" data-node-id="41-474" className="Oval w-20 h-20 left-[1177px] top-[6348px] absolute rounded-full" src="/assets/41-474.webp" />
+  <img data-layer="Oval" data-node-id="41-474" className="Oval w-20 h-20 left-[1177px] top-[6348px] absolute rounded-full" src="/assets/testimonials/avatar-3.webp" />
   <div data-layer="Graham Griffiths" data-node-id="41-475" className="GrahamGriffiths left-[1004px] top-[6357px] absolute text-right justify-start text-[#0f1f45] text-2xl font-bold font-['Readex_Pro']">[اسم العميل]</div>
   <div data-layer="Twitor" data-node-id="41-476" className="Twitor left-[1051px] top-[6392px] absolute text-right justify-start text-[#0f1f45] text-base font-normal font-['Almarai']">[الجهة / الدورة]</div>
   <div data-layer="Rectangle" data-node-id="41-477" className="Rectangle w-[586px] h-[336px] left-[134px] top-[6075px] absolute rounded-br-md border border-[#ebd9b0]" />
-  <img data-layer="star" data-node-id="41-478" className="Star w-[152px] h-6 left-[520px] top-[6124px] absolute" src="/assets/41-478.svg" />
+  <img data-layer="star" data-node-id="41-478" className="Star w-[152px] h-6 left-[520px] top-[6124px] absolute" src="/assets/testimonials/rating-4.svg" />
   <div data-layer="Promote your product" data-node-id="41-484" className="PromoteYourProduct left-[182px] top-[6184px] absolute text-right justify-start text-[#0f1f45]/60 text-base font-normal font-['Almarai']">[نص رأي مؤقت]</div>
-  <img data-layer="Oval" data-node-id="41-485" className="Oval w-20 h-20 left-[592px] top-[6284px] absolute rounded-full" src="/assets/41-485.webp" />
+  <img data-layer="Oval" data-node-id="41-485" className="Oval w-20 h-20 left-[592px] top-[6284px] absolute rounded-full" src="/assets/testimonials/avatar-4.webp" />
   <div data-layer="Maria Trofimova" data-node-id="41-486" className="MariaTrofimova left-[419px] top-[6293px] absolute text-right justify-start text-[#0f1f45] text-2xl font-bold font-['Readex_Pro']">[اسم العميل]</div>
   <div data-layer="Whochat" data-node-id="41-487" className="Whochat left-[466px] top-[6328px] absolute text-right justify-start text-[#0f1f45] text-base font-normal font-['Almarai']">[الجهة / الدورة]</div>
   <div data-layer="Light/Button/Secondary/Text" data-node-id="41-488" className="LightButtonSecondaryText h-12 px-8 left-[674px] top-[6540px] absolute rounded-md shadow-[0px_3px_9px_0px_rgba(15,31,69,0.08)] inline-flex justify-center items-center">
@@ -180,13 +180,13 @@ export default function FigmaReference() {
   <div data-layer="Light/Button/Primary/Text" data-node-id="41-695" className="LightButtonPrimaryText h-12 px-8 left-[1060px] top-[7172px] absolute rounded-md shadow-[0px_3px_9px_0px_rgba(15,31,69,0.08)] inline-flex justify-center items-center">
     <div data-layer="تصفح الدورات" data-node-id="I41-695;31:21" className="justify-start text-[#0f1f45] text-[15px] font-semibold font-['Readex_Pro']">تواصل معنا</div>
   </div>
-  <img data-layer="pic" data-node-id="41-696" className="Pic w-[443.75px] h-[431.75px] left-[205px] top-[6796.25px] absolute" src="/assets/41-696.svg" />
+  <img data-layer="pic" data-node-id="41-696" className="Pic w-[443.75px] h-[431.75px] left-[205px] top-[6796.25px] absolute" src="/assets/home/cta-illustration.svg" />
   <div data-layer="Agency" data-node-id="41-728" className="Agency left-[1232px] top-[7389px] absolute text-right justify-start text-[#0f1f45] text-2xl font-bold font-['Readex_Pro']">خوارزم</div>
   <div data-layer="Menu" data-node-id="41-729" className="Menu left-[955px] top-[7392px] absolute text-right justify-start text-[#e5b65c] text-base font-medium font-['Readex_Pro']">القائمة</div>
   <div data-layer="About Services Blog" data-node-id="41-730" className="AboutServicesBlog left-[929px] top-[7440px] absolute text-right justify-start text-[#0f1f45] text-base font-normal font-['Almarai']">من نحن<br/>الخدمات<br/>الأعمال<br/>تواصل معنا</div>
   <div data-layer="Service" data-node-id="41-731" className="Service left-[652px] top-[7392px] absolute text-right justify-start text-[#e5b65c] text-base font-medium font-['Readex_Pro']">خدماتنا</div>
   <div data-layer="Design Development M" data-node-id="41-732" className="DesignDevelopmentM left-[595px] top-[7440px] absolute text-right justify-start text-[#0f1f45] text-base font-normal font-['Almarai']">الدورات التعليمية<br/>تصميم المواقع<br/>تطوير التطبيقات<br/>خدمات أخرى</div>
-  <img data-layer="social" data-node-id="41-733" className="Social w-40 h-12 left-[135px] top-[7380px] absolute" src="/assets/41-733.svg" />
+  <img data-layer="social" data-node-id="41-733" className="Social w-40 h-12 left-[135px] top-[7380px] absolute" src="/assets/figma-reference/social-home.svg" />
   <div data-layer="Rectangle" data-node-id="41-745" className="Rectangle w-[1170px] h-px left-[135px] top-[7636px] absolute bg-[#ebd9b0]" />
   <div data-layer="Copyright © 2022 Laa" data-node-id="41-746" className="Copyright2022Laa left-[998px] top-[7680px] absolute text-right justify-start text-[#0f1f45]/60 text-base font-normal font-['Almarai']">© 2026 أكاديمية خوارزم. جميع الحقوق محفوظة.</div>
   <div data-layer="Privacy Policy" data-node-id="41-747" className="PrivacyPolicy left-[111px] top-[7680px] absolute text-right justify-start text-[#0f1f45] text-base font-normal font-['Almarai']">سياسة الخصوصية</div>

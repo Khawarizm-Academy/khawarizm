@@ -36,7 +36,7 @@ function ProjectPage() {
   const project = PROJECTS.find((item) => item.id === projectId) ?? PROJECTS[0];
   if (!project) return <NotFoundPage />;
   const related = PROJECTS.filter((item) => item.id !== project.id).slice(0, 2);
-  const gallery = [project.image, "/assets/41-316.webp", "/assets/41-325.webp", "/assets/41-334.webp", "/assets/41-307.webp"].filter(Boolean) as string[];
+  const gallery = [project.image, "/assets/projects/project-2.webp", "/assets/projects/project-3.webp", "/assets/projects/project-4.webp", "/assets/projects/project-1.webp"].filter(Boolean) as string[];
 
   return (
     <>
@@ -116,7 +116,7 @@ function ProjectPage() {
           title="جاهز تبدأ مشروعك؟"
           description="تواصل معنا اليوم، وسنساعدك في تحويل فكرتك إلى مشروع حقيقي."
           cta={{ href: ROUTES.contact, label: "تواصل معنا" }}
-          media={<img src="/assets/41-3240.svg" alt="" className="mx-auto w-full max-w-110 object-contain" />}
+          media={<img src="/assets/shared/cta-illustration.svg" alt="" className="mx-auto w-full max-w-110 object-contain" />}
           className="md:gap-16 md:py-20"
         />
       </Section>
