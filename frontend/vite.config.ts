@@ -44,8 +44,28 @@ const PRERENDER_ROUTES: string[] = [
   ROUTES.terms,
 ]
 
+// Vercel's build image does not provide the system libraries required by the
+// Chrome binary downloaded by Puppeteer. The serverless Chromium package
+// includes a compatible self-contained binary; local builds continue using
+// Puppeteer's normal Chromium installation for faster iteration.
+async function getLaunchOptions(): Promise<Record<string, unknown>> {
+  const baseArgs = ['--no-sandbox', '--disable-setuid-sandbox', '--disable-dev-shm-usage']
+
+  if (process.env.VERCEL) {
+    const { default: chromium } = await import('@sparticuz/chromium')
+
+    return {
+      args: [...chromium.args, ...baseArgs],
+      executablePath: await chromium.executablePath(),
+      headless: 'shell',
+    }
+  }
+
+  return { args: baseArgs }
+}
+
 // https://vite.dev/config/
-export default defineConfig({
+export default defineConfig(async () => ({
   plugins: [
     react(),
     babel({ presets: [reactCompilerPreset()] }),
@@ -64,9 +84,7 @@ export default defineConfig({
         /** Wait past route lazy-loading and the page transition before snapshotting. */
         renderAfterTime: 2_000,
         maxConcurrentRoutes: 2,
-        launchOptions: {
-          args: ['--no-sandbox', '--disable-setuid-sandbox', '--disable-dev-shm-usage'],
-        },
+        launchOptions: await getLaunchOptions(),
       },
       /** The snapshot DOM resolves asset hrefs against the prerender server — point them at production. */
       postProcess(renderedRoute) {
@@ -82,4 +100,4 @@ export default defineConfig({
       '@': path.resolve(import.meta.dirname, './src'),
     },
   },
-})
+}))
